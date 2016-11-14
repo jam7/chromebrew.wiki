@@ -25,7 +25,7 @@
 |gcc|self-host gcc package|
 |gdal|source|
 |geos|source|
-|gettext|working|
+|gettext|working (compiled with expat)|
 |git|working only binary though|
 |glibc|self-host gcc package|
 |gmp|self-host gcc package/working|
